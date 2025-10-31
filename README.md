@@ -1,14 +1,32 @@
-# MERN Stack Skill Development Class
+# 🐈 Cat Facts App
 
-This repository contains notes and information from the **Skill Development Class** organized by **PES College of Engineering, Mandya**.
+This is a fun and simple web project that displays **random cat facts** using the **MeowFacts API**.  
+It was created as part of a **skill development session** arranged by my **college**, where industry experts taught us about **MERN stack and API integration**.
 
-## 👨‍🏫 About the Session
-The session was conducted by **industry experts** from **[Company Name]**, where we learned about the **MERN Stack** (MongoDB, Express.js, React.js, and Node.js).
+---
 
-## 💡 Key Learnings
-- Introduction to Full Stack Development
-- Setting up MongoDB and Express.js backend
-- Creating REST APIs with Node.js
-- Building interactive frontends using React.js
-- Connecting frontend and backend
-- Deployment basics
+## 🚀 Features
+- Fetches random cat facts from an online API  
+- Uses **asynchronous JavaScript (`async/await`)** for API calls  
+- Simple and clean **HTML + JavaScript** structure  
+- Interactive button to get a new fact each time  
+
+---
+
+## 🧠 Technologies Used
+- **HTML**
+- **JavaScript (Fetch API)**
+
+---
+
+## 🧩 How It Works
+1. Click on the **"Get Fact"** button.  
+2. The app makes an API call to  
+   👉 `https://meowfacts.herokuapp.com/`  
+3. A random cat fact appears on the screen 🐾  
+
+---
+
+## 🏫 About the Class
+This project was created during a **Skill Development Class** organized by **PES College of Engineering, Mandya**,  
+where **company experts** taught us the **MERN Stack** and practical web development skills.
